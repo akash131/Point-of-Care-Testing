@@ -33,3 +33,9 @@ __all__ = [
     "DropletGenerator",
     "Droplet",
 ]
+
+# Aether integration (2026-11-29): also export the names the package's own tests import.
+from poct.microfluidics.channels import ChannelGeometry, ChannelType
+from poct.microfluidics.valves import ValveMode
+from poct.microfluidics.droplets import DropletGeneratorConfig
+__all__ += ["ChannelGeometry", "ChannelType", "ValveMode", "DropletGeneratorConfig"]
